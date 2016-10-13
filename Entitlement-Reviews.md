@@ -4,4 +4,4 @@
 ## Controls
 ### Scope
 Access review scope must include the user account, the privilege, and the component or data being accessed.
-     Guideline: Last logon is not in scope for access reviews.
+`Guideline: Last logon is not in scope for access reviews.`
